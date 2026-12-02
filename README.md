@@ -8,7 +8,7 @@
 
 > A curated list of awesome RethinkDB resources, libraries, tools and applications
 
-Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,596 | 🐛 102 | 📅 2026-09-02 list. Feel free to improve this list by [contributing](CONTRIBUTING.md)!
+Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,309 | 🐛 102 | 📅 2026-09-02 list. Feel free to improve this list by [contributing](CONTRIBUTING.md)!
 
 ### Table of Contents
 
@@ -118,7 +118,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,596 |
 
 ##### ORM
 
-* [NoBrainer](https://github.com/nviennot/nobrainer) ⭐ 384 | 🐛 18 | 🌐 Ruby | 📅 2025-04-28 - Ruby ORM for RethinkDB.
+* [NoBrainer](https://github.com/nviennot/nobrainer) ⭐ 384 | 🐛 19 | 🌐 Ruby | 📅 2025-04-28 - Ruby ORM for RethinkDB.
 * Maintainer: `Nicolas Viennot`  [![Github](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/16/github.png)](https://github.com/nviennot) [![Twitter](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/16/twitter.png)](https://twitter.com/nviennot)
 
 ##### Technology Integrations
@@ -252,4 +252,4 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,596 |
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

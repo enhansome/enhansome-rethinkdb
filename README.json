@@ -302,7 +302,7 @@
                 "language": "Ruby",
                 "license": "NOASSERTION",
                 "last_commit": "2025-04-28T08:03:24Z",
-                "open_issues": 18,
+                "open_issues": 19,
                 "owner": "NoBrainerORM",
                 "repo": "nobrainer",
                 "stars": 384,
@@ -1249,7 +1249,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:44:01.122Z",
+    "last_updated": "2026-12-02T13:03:33.268Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome RethinkDB resources, libraries, tools and applications",
